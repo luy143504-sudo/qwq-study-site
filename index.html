@@ -331,37 +331,126 @@ footer{
       </article>
     </section>
 
-    <!-- ============ 物理 ============ -->
-    <section class="zone" id="physics">
-      <h2>物理专区</h2>
-      <p class="zone-sub">概念、公式推导、题目思路。此区可与我自己做的物理网站内容对接。结构如下，内容待填。</p>
+ <!-- ===== 物理专区 ===== -->
+<section id="physics">
+  <h2>物理专区 · AS Physics Waves Lab</h2>
+  <p class="note">
+    以下实验台由独立项目 <code>double-slit</code> 提供，通过 iframe 嵌入。
+    两个站点代码完全分离，可各自独立更新。
+  </p>
 
-      <article class="block" id="phy-concept">
-        <h3>知识点</h3>
-        <ul>
-          <li>力学：牛顿定律、动量、能量 <span class="todo">待补充</span></li>
-          <li>电磁：电场、电路、磁场 <span class="todo">待补充</span></li>
-          <li>波动与光学 <span class="todo">待补充</span></li>
-        </ul>
-      </article>
+  <!-- ===== 模块 1：横波 ===== -->
+  <div class="block">
+    <h3>1. Transverse Wave 横波</h3>
+    <p><b>知识点：</b>质点做简谐振动（上下运动），波形向右传播。质点本身不随波迁移。</p>
+    <p class="formula">$$v = f\lambda$$</p>
+    <details>
+      <summary>📌 公式推导</summary>
+      <p>波在一个周期 $T$ 内传播一个波长 $\lambda$，故 $v = \dfrac{\lambda}{T} = f\lambda$。</p>
+    </details>
+    <details>
+      <summary>✏️ 自测</summary>
+      <p>若 $f = 2.0\ \text{Hz}$，$\lambda = 8.0\ \text{cm}$，求 $v$。</p>
+      <p class="ans">答：$v = 2.0 \times 8.0 = 16\ \text{cm/s}$</p>
+    </details>
+    <iframe src="https://luy143504-sudo.github.io/double-slit/index.html"
+            title="Transverse Wave Lab"
+            width="100%" height="520"
+            style="border:1px solid #d8cbb0; border-radius:8px; background:#1a1a1a;"
+            loading="lazy">
+    </iframe>
+    <p><a href="https://luy143504-sudo.github.io/double-slit/index.html"
+          target="_blank" rel="noopener">↗ 在新标签页打开完整实验台</a></p>
+  </div>
 
-      <article class="block" id="phy-derive">
-        <h3>公式推导</h3>
-        <p>示例：匀变速直线运动位移公式的推导思路 <span class="todo">待补充完整推导</span></p>
-        <div class="formula">$s=v_0 t+\tfrac{1}{2}at^2$</div>
-      </article>
+  <!-- ===== 模块 2：驻波 ===== -->
+  <div class="block">
+    <h3>2. Stationary Wave 驻波</h3>
+    <p><b>知识点：</b>两列同频率、同振幅、反向传播的波叠加形成。波节（Node）振幅为零，波腹（Anti-node）振幅最大。</p>
+    <p class="formula">$$\lambda_n = \frac{2L}{n}$$</p>
+    <details>
+      <summary>📌 关键结论</summary>
+      <ul>
+        <li>相邻两波节间距 $= \dfrac{\lambda}{2}$</li>
+        <li>两端固定弦：$n$ 次谐波对应 $n$ 个波腹</li>
+      </ul>
+    </details>
+    <details>
+      <summary>✏️ 自测</summary>
+      <p>弦长 $L = 50\ \text{cm}$，求第 3 谐波的波长。</p>
+      <p class="ans">答：$\lambda_3 = \dfrac{2 \times 50}{3} \approx 33.3\ \text{cm}$</p>
+    </details>
+  </div>
 
-      <article class="block" id="phy-problem">
-        <h3>题目思路</h3>
-        <div class="note"><span class="k">待填：</span>把我自己物理网站里的典型例题、解题套路迁移到这里，并统一成折叠式自测格式。</div>
-        <details>
-          <summary>Show answers（自测示例：自由落体 2 秒下落高度）</summary>
-          <div class="body">
-            <p>$h=\tfrac12 g t^2=\tfrac12\times9.8\times4\approx19.6\ \text{m}$</p>
-          </div>
-        </details>
-      </article>
-    </section>
+  <!-- ===== 模块 3：双缝干涉 ===== -->
+  <div class="block">
+    <h3>3. Double-Slit Interference 双缝干涉</h3>
+    <p><b>知识点：</b>相干光源通过双缝后在屏上形成明暗相间条纹。</p>
+    <p class="formula">$$\Delta y = \frac{\lambda D}{d}$$</p>
+    <details>
+      <summary>📌 干涉条件</summary>
+      <ul>
+        <li><b>相长（明纹）：</b>路径差 $= n\lambda$</li>
+        <li><b>相消（暗纹）：</b>路径差 $= (n+\tfrac{1}{2})\lambda$</li>
+      </ul>
+    </details>
+    <details>
+      <summary>✏️ 自测</summary>
+      <p>$\lambda = 550\ \text{nm}$，$d = 1.0\ \text{mm}$，$D = 2.0\ \text{m}$，求条纹间距 $\Delta y$。</p>
+      <p class="ans">答：$\Delta y = \dfrac{550 \times 10^{-9} \times 2.0}{1.0 \times 10^{-3}} = 1.1\ \text{mm}$</p>
+    </details>
+  </div>
+
+  <!-- ===== 模块 4：多普勒效应 ===== -->
+  <div class="block">
+    <h3>4. Doppler Effect 多普勒效应</h3>
+    <p><b>知识点：</b>波源与观察者相对运动时，观察者接收到的频率发生变化。</p>
+    <p class="formula">$$f' = f \cdot \frac{v}{v \mp v_s}$$</p>
+    <details>
+      <summary>📌 符号约定</summary>
+      <ul>
+        <li>波源<b>靠近</b>观察者：分母取 $v - v_s$，$f' > f$（频率升高）</li>
+        <li>波源<b>远离</b>观察者：分母取 $v + v_s$，$f' < f$（频率降低）</li>
+      </ul>
+    </details>
+    <details>
+      <summary>✏️ 自测</summary>
+      <p>$f = 440\ \text{Hz}$，$v = 340\ \text{m/s}$，$v_s = 20\ \text{m/s}$ 靠近，求 $f'$。</p>
+      <p class="ans">答：$f' = 440 \times \dfrac{340}{340-20} \approx 467\ \text{Hz}$</p>
+    </details>
+  </div>
+
+  <!-- ===== 模块 5：偏振 ===== -->
+  <div class="block">
+    <h3>5. Polarisation 偏振</h3>
+    <p><b>知识点：</b>只有横波才能发生偏振。偏振片只允许特定振动方向的分量通过。</p>
+    <p class="formula">$$I = I_0 \cos^2\theta$$</p>
+    <details>
+      <summary>📌 马吕斯定律</summary>
+      <p>$\theta$ 为两偏振片透振方向夹角。当 $\theta = 90°$ 时，$I = 0$，光被完全阻挡。</p>
+    </details>
+    <details>
+      <summary>✏️ 自测</summary>
+      <p>若 $\theta = 60°$，求 $I/I_0$。</p>
+      <p class="ans">答：$\cos^2 60° = (0.5)^2 = 0.25$，即 $I = 0.25 I_0$</p>
+    </details>
+  </div>
+
+  <!-- ===== 统一实验台入口 ===== -->
+  <div class="block" style="border-top:2px solid #d8cbb0; padding-top:16px;">
+    <h3>🔬 交互式实验台（完整）</h3>
+    <p>下面这个实验台包含全部 5 个模块，可在内部点击顶部标签切换。</p>
+    <iframe src="https://luy143504-sudo.github.io/double-slit/index.html"
+            title="AS Physics Waves Lab - Full"
+            width="100%" height="600"
+            style="border:1px solid #d8cbb0; border-radius:8px; background:#1a1a1a;"
+            loading="lazy">
+    </iframe>
+    <p><a href="https://luy143504-sudo.github.io/double-slit/index.html"
+          target="_blank" rel="noopener">↗ 在新标签页打开（推荐，体验更好）</a></p>
+  </div>
+
+</section>
 
     <!-- ============ 关于 ============ -->
     <section class="zone" id="about">
